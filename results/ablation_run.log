@@ -1,0 +1,771 @@
+2026-04-11 19:18:59,658 [ablation] Loading and preprocessing UAVIDS-2025 ...
+2026-04-11 19:18:59,922 [ablation] Config: clients=5  rounds=5  fast=True
+2026-04-11 19:18:59,922 [ablation] === Strategy Sweep ===
+2026-04-11 19:18:59,922 [ablation] [strategy] fedavg
+2026-04-11 19:19:34,196 [ablation] [strategy] fedprox
+2026-04-11 19:20:13,356 [ablation] [strategy] fedmedian
+2026-04-11 19:20:32,078 [ablation] Saved strategies ablation results to /Users/leo/Desktop/Federated Learning/results/ablation/strategies.json
+2026-04-11 19:20:32,724 [ablation] Saved strategies bar chart
+2026-04-11 19:20:32,724 [ablation] === Alpha (non-IID) Sweep ===
+2026-04-11 19:20:32,724 [ablation] [alpha] α=0.1
+2026-04-11 19:21:10,554 [ablation] [alpha] α=0.3
+2026-04-11 19:21:48,582 [ablation] [alpha] α=0.5
+2026-04-11 19:22:26,765 [ablation] [alpha] α=1.0
+2026-04-11 19:23:04,936 [ablation] [alpha] α=10.0
+2026-04-11 19:23:43,371 [ablation] Saved alpha ablation results to /Users/leo/Desktop/Federated Learning/results/ablation/alpha.json
+2026-04-11 19:23:43,482 [ablation] Saved alpha bar chart
+2026-04-11 19:23:43,482 [ablation] === Attacker Ratio Sweep ===
+2026-04-11 19:23:43,482 [ablation] [attacker_ratio] ratio=0.00
+2026-04-11 19:24:48,565 [ablation] [attacker_ratio] ratio=0.05
+[preprocess] Train: 97,736  Test: 24,435
+[preprocess] Features: 16  Classes: 5
+  Blackhole Attack    : 20,888 train samples
+  Flooding Attack     : 15,781 train samples
+  Normal Traffic      : 20,937 train samples
+  Sybil Attack        : 19,261 train samples
+  Wormhole Attack     : 20,869 train samples
+[preprocess] Saved scaler and label encoder to /Users/leo/Desktop/Federated Learning/artifacts
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[evaluate] Saved convergence plot to /Users/leo/Desktop/Federated Learning/results/ablation/strategies_convergence.png
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   24112  2370     9  3133  18591     9
+  [  1]   14762    10    10    10   435  14297
+  [  2]    8438  3316    11    10    38  5063
+  [  3]    1820    10   520    11   187  1092
+  [  4]   48604  15182  15231  17773    10   408
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10663  6465   496  3368   325     9
+  [  1]   10786   192   332    10  1693  8559
+  [  2]   17081  7230   928    10  2858  6055
+  [  3]   25487   652  3436  17043   725  3631
+  [  4]   33719  6349  10589   506  13660  2615
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters2026-04-11 19:25:54,838 [ablation] [attacker_ratio] ratio=0.10
+2026-04-11 19:26:53,559 [ablation] [attacker_ratio] ratio=0.15
+2026-04-11 19:27:47,293 [ablation] [attacker_ratio] ratio=0.20
+
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   19108  1756  5768  6086  1898  3600
+  [  1]   32683  9577  6539  8358  1488  6721
+  [  2]   11018   847   631  2480  3055  4005
+  [  3]   16002  5374  1391  1763  1924  5550
+  [  4]   18925  3334  1452  2250  10896   993
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   21543  5221  2914  5528  3293  4587
+  [  1]   19589  3021  4306  3186  3602  5474
+  [  2]   18304  2529  2525  4616  3824  4810
+  [  3]   15798  3463  2322  4208  3469  2336
+  [  4]   22502  6654  3714  3399  5073  3662
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[evaluate] Saved convergence plot to /Users/leo/Desktop/Federated Learning/results/ablation/alpha_convergence.png
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters2026-04-11 19:28:54,086 [ablation] [attacker_ratio] ratio=0.25
+2026-04-11 19:29:49,880 [ablation] [attacker_ratio] ratio=0.30
+2026-04-11 19:31:00,208 [ablation] Saved attacker_open ablation results to /Users/leo/Desktop/Federated Learning/results/ablation/attacker_open.json
+2026-04-11 19:31:00,335 [ablation] Saved attacker_open bar chart
+2026-04-11 19:31:00,335 [ablation] Saved attacker_closed ablation results to /Users/leo/Desktop/Federated Learning/results/ablation/attacker_closed.json
+2026-04-11 19:31:00,449 [ablation] Saved attacker_closed bar chart
+2026-04-11 19:31:00,449 [ablation] === Open-loop vs Closed-loop Feedback ===
+2026-04-11 19:31:00,449 [ablation] [feedback] open-loop vs closed-loop
+
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters2026-04-11 19:31:57,089 [ablation] Saved feedback ablation results to /Users/leo/Desktop/Federated Learning/results/ablation/feedback.json
+2026-04-11 19:31:57,089 [ablation] All ablation studies complete. Results in /Users/leo/Desktop/Federated Learning/results/ablation
+
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[evaluate] Saved convergence plot to /Users/leo/Desktop/Federated Learning/results/ablation/attacker_open_convergence.png
+[evaluate] Saved convergence plot to /Users/leo/Desktop/Federated Learning/results/ablation/attacker_closed_convergence.png
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[evaluate] Saved convergence plot to /Users/leo/Desktop/Federated Learning/results/ablation/feedback_comparison.png

@@ -1,0 +1,256 @@
+2026-04-11 19:38:17,968 [closed_loop] === OFFLINE CLOSED-LOOP MODE ===
+2026-04-11 19:38:18,345 [closed_loop] Starting 10-round closed-loop simulation with 5 clients (warm-start: 2 rounds)
+2026-04-11 19:38:18,347 [closed_loop] --- Round 1/10 ---
+2026-04-11 19:38:32,407 [closed_loop]   Round 1: open=0.2146  closed=0.2137  [warm=True]
+2026-04-11 19:38:32,407 [closed_loop] --- Round 2/10 ---
+2026-04-11 19:38:43,497 [closed_loop]   Round 2: open=0.2137  closed=0.2137  [warm=True]
+2026-04-11 19:38:43,497 [closed_loop] --- Round 3/10 ---
+2026-04-11 19:38:51,673 [closed_loop]   Client 0: masked 1090/1092 attack flows
+2026-04-11 19:38:51,749 [closed_loop]   Client 1: masked 104/1243 attack flows
+2026-04-11 19:38:51,848 [closed_loop]   Client 2: masked 793/1582 attack flows
+2026-04-11 19:38:51,999 [closed_loop]   Client 3: masked 2548/2603 attack flows
+2026-04-11 19:38:52,189 [closed_loop]   Client 4: masked 349/3251 attack flows
+2026-04-11 19:38:52,189 [closed_loop]   Blacklist update: ['192.168.0.1', '192.168.0.4', '192.168.0.2', '192.168.0.5', '192.168.0.3']
+2026-04-11 19:38:54,972 [closed_loop]   Round 3: open=0.2137  closed=0.2137  [warm=False]
+2026-04-11 19:38:54,972 [closed_loop] --- Round 4/10 ---
+2026-04-11 19:39:01,133 [closed_loop]   Client 0: masked 886/1092 attack flows
+2026-04-11 19:39:01,209 [closed_loop]   Client 1: masked 1122/1243 attack flows
+2026-04-11 19:39:01,303 [closed_loop]   Client 2: masked 1559/1582 attack flows
+2026-04-11 19:39:01,450 [closed_loop]   Client 3: masked 329/2603 attack flows
+2026-04-11 19:39:01,640 [closed_loop]   Client 4: masked 3251/3251 attack flows
+2026-04-11 19:39:01,640 [closed_loop]   Blacklist update: ['192.168.0.1', '192.168.0.4', '192.168.0.2', '192.168.0.5', '192.168.0.3']
+2026-04-11 19:39:04,458 [closed_loop]   Round 4: open=0.2137  closed=0.1614  [warm=False]
+2026-04-11 19:39:04,459 [closed_loop] --- Round 5/10 ---
+2026-04-11 19:39:13,413 [closed_loop]   Round 5: open=0.2446  closed=0.2437  [warm=False]
+2026-04-11 19:39:13,413 [closed_loop] --- Round 6/10 ---
+2026-04-11 19:39:25,059 [closed_loop]   Round 6: open=0.1614  closed=0.2143  [warm=False]
+2026-04-11 19:39:25,059 [closed_loop] --- Round 7/10 ---
+2026-04-11 19:39:36,434 [closed_loop]   Round 7: open=0.3072  closed=0.2142  [warm=False]
+2026-04-11 19:39:36,435 [closed_loop] --- Round 8/10 ---
+2026-04-11 19:39:44,832 [closed_loop]   Client 1: masked 9/1243 attack flows
+2026-04-11 19:39:44,934 [closed_loop]   Client 2: masked 9/1582 attack flows
+2026-04-11 19:39:45,090 [closed_loop]   Client 3: masked 81/2603 attack flows
+2026-04-11 19:39:45,292 [closed_loop]   Client 4: masked 258/3251 attack flows
+2026-04-11 19:39:45,292 [closed_loop]   Blacklist update: ['192.168.0.2', '192.168.0.5', '192.168.0.3', '192.168.0.4']
+2026-04-11 19:39:48,255 [closed_loop]   Round 8: open=0.3558  closed=0.3845  [warm=False]
+2026-04-11 19:39:48,255 [closed_loop] --- Round 9/10 ---
+2026-04-11 19:39:56,561 [closed_loop]   Client 0: masked 623/1092 attack flows
+2026-04-11 19:39:56,633 [closed_loop]   Client 1: masked 11/1243 attack flows
+2026-04-11 19:39:56,734 [closed_loop]   Client 2: masked 13/1582 attack flows
+2026-04-11 19:39:56,887 [closed_loop]   Client 3: masked 27/2603 attack flows
+2026-04-11 19:39:57,075 [closed_loop]   Client 4: masked 31/3251 attack flows
+2026-04-11 19:39:57,075 [closed_loop]   Blacklist update: ['192.168.0.1', '192.168.0.4', '192.168.0.2', '192.168.0.5', '192.168.0.3']
+2026-04-11 19:39:59,866 [closed_loop]   Round 9: open=0.3867  closed=0.1971  [warm=False]
+2026-04-11 19:39:59,867 [closed_loop] --- Round 10/10 ---
+2026-04-11 19:40:11,029 [closed_loop]   Round 10: open=0.1974  closed=0.2135  [warm=False]
+2026-04-11 19:40:12,646 [closed_loop] Results saved to /Users/leo/Desktop/Federated Learning/results/closed_loop_results.json
+[preprocess] Train: 97,736  Test: 24,435
+[preprocess] Features: 16  Classes: 5
+  Blackhole Attack    : 20,888 train samples
+  Flooding Attack     : 15,781 train samples
+  Normal Traffic      : 20,937 train samples
+  Sybil Attack        : 19,261 train samples
+  Wormhole Attack     : 20,869 train samples
+[preprocess] Saved scaler and label encoder to /Users/leo/Desktop/Federated Learning/artifacts
+
+[partition] 5 clients, 5 classes
+  Client  Samples  C0  C1  C2  C3  C4
+  [  0]   10922  4980  1174  3957   729    82
+  [  1]   12436   570   923    97  3624  7222
+  [  2]   15826  5444  1710    13  2862  5797
+  [  3]   26035  1184  3751  15654  1181  4265
+  [  4]   32517  8710  8223  1216  10865  3503
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+============================================================
+  Accuracy : 0.2135
+  Macro-F1 : 0.0704
+============================================================
+                  precision    recall  f1-score   support
+
+Blackhole Attack       0.00      0.00      0.00      5222
+ Flooding Attack       0.00      0.00      0.00      3945
+  Normal Traffic       0.00      0.00      0.00      5235
+    Sybil Attack       0.00      0.00      0.00      4816
+ Wormhole Attack       0.21      1.00      0.35      5217
+
+        accuracy                           0.21     24435
+       macro avg       0.04      0.20      0.07     24435
+    weighted avg       0.05      0.21      0.08     24435
+
+[evaluate] Saved convergence plot to /Users/leo/Desktop/Federated Learning/results/closed_loop_convergence.png
+25 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+[model] IDSModel — 33,925 trainable parameters
+
+============================================================
+  Accuracy : 0.2137
+  Macro-F1 : 0.0704
+============================================================
+                  precision    recall  f1-score   support
+
+Blackhole Attack       0.21      1.00      0.35      5222
+ Flooding Attack       0.00      0.00      0.00      3945
+  Normal Traffic       0.00      0.00      0.00      5235
+    Sybil Attack       0.00      0.00      0.00      4816
+ Wormhole Attack       0.00      0.00      0.00      5217
+
+        accuracy                           0.21     24435
+       macro avg       0.04      0.20      0.07     24435
+    weighted avg       0.05      0.21      0.08     24435
+
+[evaluate] Saved convergence plot to /Users/leo/Desktop/Federated Learning/results/closed_loop_convergence.png

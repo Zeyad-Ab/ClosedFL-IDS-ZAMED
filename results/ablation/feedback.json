@@ -1,0 +1,44 @@
+{
+  "Open-Loop FL": {
+    "strategy": "fedavg",
+    "alpha": 0.5,
+    "attacker_ratio": 0.15,
+    "closed_loop": false,
+    "model_type": "cnn",
+    "dp_epsilon": 0.0,
+    "compression_ratio": 1.0,
+    "final_accuracy": 0.8621240024554941,
+    "final_macro_f1": 0.8647213443605585,
+    "history_accuracy": [
+      0.5927972171066094,
+      0.7484346224677716,
+      0.8279926335174954,
+      0.8473910374462861,
+      0.8621240024554941
+    ],
+    "communication_cost_MB": 6.470680236816406,
+    "ms_per_sample": 0.05733258250169456,
+    "n_params": 33925
+  },
+  "ClosedFL-IDS": {
+    "strategy": "fedavg",
+    "alpha": 0.5,
+    "attacker_ratio": 0.15,
+    "closed_loop": true,
+    "model_type": "cnn",
+    "dp_epsilon": 0.0,
+    "compression_ratio": 1.0,
+    "final_accuracy": 0.8654798444853693,
+    "final_macro_f1": 0.8668282692809586,
+    "history_accuracy": [
+      0.5970943319009617,
+      0.7099242889298137,
+      0.8151012891344384,
+      0.8565991405770411,
+      0.8654798444853693
+    ],
+    "communication_cost_MB": 6.470680236816406,
+    "ms_per_sample": 0.05570509658195078,
+    "n_params": 33925
+  }
+}
